@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'AO3400_SOT23'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "PUOLOP", "AO3400-SOT23" (!) = "", "SOT95P240X120-3N", "SOT23 (3-Pin)", "", "", "", "", "30V N-Channel Enhancement-Mode MOSFET", "https://datasheet.lcsc.com/szlcsc/1811201620_PUOLOP-AO3400-SOT23_C332101.pdf", "1.2 mm"
+END_PART
+
+END.

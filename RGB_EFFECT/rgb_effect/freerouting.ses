@@ -1,0 +1,71 @@
+(session freerouting
+  (base_design freerouting)
+  (placement
+    (resolution um 10)
+    (component Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+      (place R3 1422200 -1259200 front 270)
+      (place R2 1422200 -1076850 front 270)
+      (place R1 1421300 -893400 front 270)
+    )
+    (component "ao3400:SOT95P240X120-3N"
+      (place Q3 1598400 -895600 front 0)
+      (place Q2 1598400 -1077550 front 0)
+      (place Q1 1598400 -1259500 front 0)
+    )
+    (component "TerminalBlock_RND:TerminalBlock_RND_205-00004_1x05_P5.00mm_Horizontal"
+      (place J3 1792725 -999500 front 270)
+    )
+    (component "TerminalBlock_RND:TerminalBlock_RND_205-00003_1x04_P5.00mm_Horizontal"
+      (place J2 1226800 -1206400 front 90)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version 9.0.7)
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net "Net-(J2-Pin_3)"
+        (wire
+          (path B.Cu 3000
+            1422200 -1076850
+            1256350 -1076850
+            1226800 -1106400
+          )
+        )
+      )
+      (net GND
+        (wire
+          (path B.Cu 3000
+            1226800 -1206400
+            1280150 -1153050
+            1422200 -1153050
+          )
+        )
+      )
+    )
+  )
+)

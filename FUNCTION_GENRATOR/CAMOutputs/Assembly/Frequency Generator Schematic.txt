@@ -1,0 +1,14 @@
+Partlist exported from C:/Users/Dayton Aardema/Documents/EAGLE/projects/Frequency Generator/Frequency Generator Schematic.sch at 11/29/2020 7:37 PM
+
+Qty Value     Device            Package  Parts                          Description               MF MPN     OC_FARNELL OC_NEWARK POPULARITY SPICEPREFIX
+1             C2,5-3            C2.5-3   C1                             CAPACITOR                                                 38                    
+8             R-US_0204/7       0204/7   R1, R2, R3, R4, R5, R7, R8, R9 RESISTOR, American symbol                                 48         R          
+8             ZENER-DIODEDO34-7 DO34Z7   D1, D2, D3, D4, D5, D6, D7, D8 Z-Diode                                                   3                     
+1   BATT      AB9V              AB9V     G2                             9-V BATTERY CLIP                                          32                    
+1   FREQ      W237-102          W237-102 X1                             WAGO SCREW CLAMP             237-102 unknown    70K9898   32                    
+1   FREQ CTRL TRIM_US-B64Y      B64Y     R6                             POTENTIOMETER                                             10                    
+1   G1        AB9V              AB9V     BATT                           9-V BATTERY CLIP                                          32                    
+1   GAIN CTRL TRIM_US-B64Y      B64Y     R10                            POTENTIOMETER                                             10                    
+1   NPN       2N3904            TO92     Q1                             NPN TRANSISTOR                                            27                    
+3   OP AMP    UA741P            DIL08    IC1, IC2, IC3                  OP AMP                                                    8                     
+1   PNP       2N3906            TO92     Q2                             PNP Transistor                                            11                    

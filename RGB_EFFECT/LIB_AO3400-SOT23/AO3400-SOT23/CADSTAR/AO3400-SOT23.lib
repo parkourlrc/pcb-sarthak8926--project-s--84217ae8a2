@@ -1,0 +1,18 @@
+.AO3400-SOT23 :1 ;30V N-Channel Enhancement-Mode MOSFET
+SOT95P240X120-3N
+*STM Q
+*NGS
+*PLB 1="G" 2="S" 3="D"
+*MXP 3
+*DFN AO3400-SOT23
+~!Manufacturer_Name (PUOLOP)
+~!Manufacturer_Part_Number (AO3400-SOT23)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://datasheet.lcsc.com/szlcsc/1811201620_PUOLOP-AO3400-SOT23_C332101.pdf)
+~!Height (1.2mm)
+~!3D_Model (AO3400-SOT23)
+AO3400-SOT23
+1.1!U 2.1!U 3.1!U 

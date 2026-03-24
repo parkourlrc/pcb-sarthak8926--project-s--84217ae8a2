@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AO3400-SOT23
+D 30V N-Channel Enhancement-Mode MOSFET
+K
+F https://datasheet.lcsc.com/szlcsc/1811201620_PUOLOP-AO3400-SOT23_C332101.pdf
+$ENDCMP
+#
+#End Doc Library

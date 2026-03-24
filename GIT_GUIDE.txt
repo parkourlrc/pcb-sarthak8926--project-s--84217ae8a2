@@ -1,0 +1,104 @@
+GIT GUIDE
+Project location: E:\project-s-
+=========================================================
+
+
+
+# 1️⃣ One-Time Setup 
+
+Install **Git** and clone your repository.
+
+Example:
+
+change to that path and run 
+
+```bash
+git clone https://github.com/yourusername/project-s.git
+```
+
+Now you have a local folder like:
+
+```
+E:\project-s
+```
+
+Inside it you will see:
+
+```
+project-s
+└── .git
+```
+
+`.git` connects your folder to GitHub.
+
+
+---------------------------------------------------------
+1. THE EVERYDAY WORKFLOW (Adding or Updating Files)
+---------------------------------------------------------
+Do this every time you add a new folder, update your Verilog code, or want to save your circuit designs to GitHub.
+
+
+
+Step 1: Open Terminal inside E:\project-s-
+
+Step 2: Sync your PC with the internet (Do this before starting work!)
+Command: git pull
+Explanation: This reaches out to GitHub, grabs any new changes made on the website, and downloads them to your PC so both sides match.
+
+Step 3: Prepare your files
+Command: git add .
+Explanation: The period (.) is important. It tells Git to scan your entire folder (and all nested folders inside it) to get every single new, changed, or deleted file ready for upload. 
+
+Step 4: Label your save
+Command: git commit -m "Type what you changed here"
+Explanation: This takes a permanent, locked snapshot of your work on your local PC. The "-m" stands for message, letting you leave a note for yourself about what this update does.
+
+Step 5: Upload to the internet
+Command: git push
+Explanation: This actually sends your labeled snapshot across the internet and places it safely into your GitHub repository.
+
+---------------------------------------------------------
+2. CHECKING YOUR WORK
+---------------------------------------------------------
+Command: git status
+Explanation: This acts like a radar. It prints out a list showing you exactly which files Git sees as changed, added, or deleted. Use this if you are ever unsure what Git is about to upload.
+
+---------------------------------------------------------
+3. IMPORTANT RULES & FIXES
+---------------------------------------------------------
+* The "Invisible Folder" Rule: Git completely ignores empty folders. If you make a new folder, you MUST put at least one file inside it (even just a blank text file) before Git will let you upload it.
+
+* The "Inception" Rule: Git gets confused if there is a Git project inside another Git project. If one of your project folders refuses to upload, make sure hidden files are visible in File Explorer, and check if that specific folder has its own hidden ".git" folder inside it. If it does, delete it!
+
+
+
+
+
+
+---------------------------------------------------------
+4. THE "BOTH SIDES CHANGED" WORKFLOW (Preventing Merge Errors)
+---------------------------------------------------------
+Use this if you made changes on the GitHub website AND you made changes to folders on your local PC at the same time. 
+
+If you just run `git pull`, Git will throw an error to protect your unsaved local work. You must follow this specific order: Save Local -> Download Online -> Upload Together.
+
+
+
+Step 1: Save your local work first
+Command 1: git add .
+Command 2: git commit -m "Saving my local folders before pulling online changes"
+Explanation: This safely locks your local nested folders and files into a snapshot so Git stops worrying about them getting overwritten.
+
+Step 2: Download the online changes
+Command: git pull --no-edit
+Explanation: This brings down the changes from the GitHub website and merges them with your local work. The "--no-edit" trick prevents Git from trapping you in a confusing text editor screen during the merge.
+
+Step 3: Upload everything together
+Command: git push
+Explanation: Now that your PC has successfully combined your local work and the online updates, this sends the complete, synced package back up to GitHub.
+
+
+
+
+
+

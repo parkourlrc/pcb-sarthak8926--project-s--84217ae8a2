@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "AO3400-SOT23"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-07-18-02:57:32)
+    (mountForm default
+        (footprintRef "SOT95P240X120-3N")
+        (spec "System")
+    )
+)
